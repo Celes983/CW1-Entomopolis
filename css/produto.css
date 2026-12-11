@@ -1,0 +1,100 @@
+.pagina_produto {
+  padding-top: 6rem;
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+/* fotos */
+.foto_principal,
+.foto_mini {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.foto_principal { aspect-ratio: 4 / 3; }
+.foto_mini { aspect-ratio: 1 / 1; }
+
+/* informações */
+.produto_marca {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.15rem;
+  text-transform: uppercase;
+  color: #777777;
+}
+
+.pagina_produto h1 {
+  margin: 0 0 0.25rem;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #053827;
+}
+
+.produto_cientifico {
+  font-style: italic;
+  color: #555555;
+}
+
+.produto_preco {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.produto_info h2 {
+  margin: 1.5rem 0 0.75rem;
+  font-size: 1.25rem;
+  color: #111111;
+}
+
+.nota_escala {
+  font-size: 0.85rem;
+  color: #777777;
+}
+
+/* barra de progresso com as cores do site */
+.progress {
+  --bs-progress-height: 1.5rem;
+  --bs-progress-font-size: 0.9rem;
+  --bs-progress-bar-bg: #9acd3f;
+  --bs-progress-bar-color: #111111;
+}
+
+/* botão verde do site */
+.btn-botao {
+  --bs-btn-color: #111111;
+  --bs-btn-bg: #9acd3f;
+  --bs-btn-border-color: #9acd3f;
+  --bs-btn-hover-color: #111111;
+  --bs-btn-hover-bg: #b5e05a;
+  --bs-btn-hover-border-color: #b5e05a;
+  --bs-btn-active-color: #111111;
+  --bs-btn-active-bg: #b5e05a;
+  --bs-btn-active-border-color: #b5e05a;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* seção dos outros insetos */
+.outros {
+  margin-top: 3rem;
+}
+
+.outros h2 {
+  display: inline-block;
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+.outros .card-img-top {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}

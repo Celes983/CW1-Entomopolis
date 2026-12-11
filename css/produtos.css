@@ -1,0 +1,64 @@
+.produtos {
+  padding-top: 1rem;
+  padding-bottom: 4rem;
+}
+
+/* CSS Grid, com 4 colunas iguais no computador */
+.produtos_grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.75rem rgba(0, 0, 0, 0.15);
+  overflow: hidden;               
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;              /* todas as imagens ficam quadradas */
+  object-fit: cover;              
+}
+
+.card_corpo {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;                     /* os cards ficam com a mesma altura */
+  padding: 1rem;
+}
+
+.card_corpo h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.1rem;
+}
+
+.card_corpo p {
+  margin: 0 0 0.75rem;
+  font-size: 0.95rem;
+  color: #444444;
+}
+
+.card_preco {
+  font-weight: bold;
+  color: #2e7d32 !important;
+}
+
+/* Tablet, 2 colunas */
+@media (max-width: 60rem) {
+  .produtos_grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Celular, 1 coluna */
+@media (max-width: 40rem) {
+  .produtos_grade {
+    grid-template-columns: 1fr;
+  }
+}

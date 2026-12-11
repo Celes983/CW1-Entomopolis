@@ -1,0 +1,305 @@
+/* Comentário em CSS */
+
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: "Concert One", "Lora", Georgia, serif;
+  line-height: 1.5;          /* espaçamento 1,5 em todo o site */
+}
+
+/* Fonte principal */
+@font-face {
+  font-family: "Concert One";
+  src: url("../fonts/ConcertOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/* Fonte reserva*/
+@font-face {
+  font-family: "Lora";
+  src: url("../fonts/Lora-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 700;    
+  font-style: normal;
+  font-display: swap;
+}
+/* Fonte Lora usada nos parágrafos, deixar só a Concert em tudo ficou visualmente horroroso */
+p, li {                   
+  font-family: "Lora", Georgia, serif;
+}
+
+@font-face {
+  font-family: "Lora";
+  src: url("../fonts/Lora-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Muda cor de links */
+a {
+  color:#2e7d32
+}
+
+a:hover {      /* modificado pra não conflitar com o bootstrap (antes era só a:hover) */
+    color: #a6d65b;
+    text-decoration: underline;
+}
+
+.container {       /* bootstrap também tem container mas eu prefiro o meu */
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 75rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+/* espaço em cima ao clicar em um link para não cobrir o título da seção no index */
+html { 
+  scroll-padding-top: 5rem; 
+}
+
+.banner-texto h1,
+.banner-texto h2 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 4rem);   /* cresce e diminui conforme a tela */
+  text-transform: uppercase;
+}
+
+.banner-texto {
+  color: white;
+  text-align: left;
+}
+
+.banner-texto h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 4rem);   /* cresce e diminui conforme a tela */
+  text-transform: uppercase;
+}
+
+.banner-texto p {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+}
+
+.sobre_titulo, .produtos_titulo, .noticias_titulo, .guia_titulo {   /* padroniza os títulos com o mesmo tamanho e a barra em baixo*/
+  display: inline-block;
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+/* Botão com div */
+.botao {
+  margin-top: auto;                 /* botão para o fim do card */
+  background: #9acd3f;
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.botao a {
+  display: block;                   /* a área do botão clicável */
+  padding: 0.75rem;
+  color: #111111;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.botao:hover {
+  background: #b5e05a;
+}
+
+
+/* Seção Sobre do index*/
+.sobre {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+.sobre p {
+  max-width: 55rem;                    /* evita linhas muito longas em telas grandes */
+  margin: 0 0 1.5rem;
+  text-align: justify;
+}
+
+/* Seção Notícias com iframe */
+.noticias {
+  padding-bottom: 4rem;
+}
+
+.noticias_iframe {
+  display: block;
+  width: 100%;
+  height: 24rem;
+  border: none;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.125rem 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+/* Artigo dentro do iframe no noticia-destaque.html */
+.pagina_noticia {
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.noticia {
+  display: grid;
+  grid-template-columns: 2fr 3fr;     /* imagem à esquerda, texto à direita */
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.noticia img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.noticia_data {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #777777;
+}
+
+.noticia h1 {
+  margin: 0.25rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.noticia_texto p {
+  margin: 0;
+}
+
+.noticia .botao {
+  display: inline-block;              /* o botão acompanha o tamanho do texto */
+  margin-top: 1rem;
+}
+
+.noticia .botao a {
+  padding: 0.75rem 1.5rem;
+}
+
+.guia_especies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.guia_especies a {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  border: 0.125rem solid #9acd3f;
+  border-radius: 2rem;
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.guia_especies a:hover {
+  background: #9acd3f;
+  color: #111111;
+}
+
+/* Seção Guia de cuidados */
+.guia {
+  display: flow-root;             
+  padding-bottom: 4rem;
+  font-size: 1.1rem;
+  color: #333333;
+}
+
+.guia_imagem {
+  float: left;                      /* imagem à esquerda, texto contornando */
+  width: 40%;
+  max-width: 22rem;
+  margin: 0 1.5rem 1rem 0;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.guia p {
+  margin: 0 0 1rem;
+}
+
+.guia_lista {
+  display: flow-root;        /* a lista fica ao lado da imagem, sem esconder os marcadores */
+  margin: 0 0 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.guia h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  color: #111111;
+}
+
+.guia_lista li {
+  margin-bottom: 0.5rem;
+}
+
+.guia_botao {
+  display: inline-block;
+  margin-top: 1rem;
+}
+
+.guia_botao a {
+  padding: 0.75rem 1.5rem;
+}
+
+/* Celular, iframe mais alto e artigo em uma coluna só */
+@media (max-width: 40rem) {
+  .noticias_iframe {
+    height: 34rem;
+  }
+
+  .noticia {
+    grid-template-columns: 1fr;
+  }
+  /* desfaz o float e deixa a imagem em cima do texto */
+  .guia_imagem {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 1rem;
+  }
+}
+/* carrossel da home (substitui o banner) */
+.carrossel_img {
+  height: 70vh;
+  min-height: 25rem;
+  object-fit: cover;
+}
+
+/* degradê escuro sobre a foto, para o texto ficar legível */
+.carousel-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.15));
+}
+
+/* texto no canto inferior esquerdo, alinhado ao container */
+.carousel-caption {
+  z-index: 2;
+  left: 0;
+  right: 0;
+  bottom: 4rem;
+  padding: 0;
+  text-align: left;
+}

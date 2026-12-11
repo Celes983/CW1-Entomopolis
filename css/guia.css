@@ -1,0 +1,145 @@
+.pagina_guia {
+  padding-top: 6rem;              
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+.pagina_guia h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #053827;
+}
+
+/* títulos de seção, mesma barra no index*/
+.pagina_guia h2 {
+  display: inline-block;
+  margin: 2.5rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+.pagina_guia h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+  color: #2e7d32;
+}
+
+.pagina_guia h4 {
+  margin: 1rem 0 0.25rem;
+  font-size: 1.1rem;
+  color: #111111;
+}
+
+.pagina_guia h5 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1rem;
+  color: #053827;
+}
+
+.pagina_guia h6 {
+  margin: 2rem 0 1rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #777777;
+}
+
+.pagina_guia p {
+  margin: 0 0 1rem;
+}
+
+.intro {
+  max-width: 55rem;
+  text-align: justify;
+}
+
+/* Links no texto comformatação diferente da padrão */
+.pagina_guia p a {
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 0.125rem dashed #2e7d32;
+}
+
+.pagina_guia p a:hover {
+  background: #e8e8a5;
+}
+
+.lista_passos li {
+  margin-bottom: 0.5rem;
+}
+
+/* Tabela */
+.tabela_rolagem {
+  overflow-x: auto;                /* no celular, a tabela rola de lado */
+}
+
+.tabela_guia {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.tabela_guia caption {
+  margin-bottom: 0.5rem;
+  text-align: left;
+  font-style: italic;
+  color: #555555;
+}
+
+.tabela_guia th,
+.tabela_guia td {
+  padding: 0.75rem 1rem;
+  border: 0.0625rem solid #cccccc;
+  text-align: left;
+}
+
+.tabela_guia thead th {
+  background: #053827;
+  color: #ffffff;
+}
+
+.tabela_guia tbody tr:nth-child(even) {
+  background: #f3f7ee;             /* listras alternadas */
+}
+
+/* Espécies */
+.especie {
+  display: flow-root;           /* https://www.youtube.com/watch?v=LW-MT5q6JK8 */
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  border-bottom: 0.0625rem solid #dddddd;
+}
+
+.especie img {
+  float: left;
+  width: 30%;
+  max-width: 16rem;
+  margin: 0 1.5rem 1rem 0;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.guia_botao_final {
+  display: inline-block;
+}
+
+.guia_botao_final a {
+  padding: 0.75rem 1.5rem;
+}
+
+/* no celular desfaz o float */
+@media (max-width: 40rem) {
+  .especie img {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 1rem;
+  }
+}

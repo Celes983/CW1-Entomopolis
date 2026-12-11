@@ -1,0 +1,95 @@
+.pagina_loja {
+  padding-top: 6rem;              
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+.pagina_loja h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #053827;
+}
+
+/* Títulos de seção, a mesma barra pro index e do guia */
+.pagina_loja h2 {
+  display: inline-block;
+  margin: 2.5rem 0 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+.pagina_loja .intro {
+  max-width: 55rem;
+  margin: 0 0 1rem;
+  text-align: justify;
+}
+
+/*  Formulário de filtro  */
+.filtro {
+  margin: 1.5rem 0 1rem;
+  padding: 1.5rem;
+  background: #f3f7ee;
+  border-radius: 0.5rem;
+}
+
+/* CSS Grid: 3 campos e o botão em uma linha */
+.filtro_campos {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 1rem;
+  align-items: end;            
+}
+
+.filtro label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.filtro input,
+.filtro select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+  border: 0.125rem solid #9acd3f;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.filtro button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #9acd3f;
+  color: #111111;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.filtro button:hover {
+  background: #b5e05a;
+}
+
+/* Tablet com campos em 2 colunas */
+@media (max-width: 60rem) {
+  .filtro_campos {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Celular com tudo em 1 coluna */
+@media (max-width: 40rem) {
+  .filtro_campos {
+    grid-template-columns: 1fr;
+  }
+}

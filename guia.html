@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Guia de cuidados | Entomópolis</title>
+        <link rel="icon" href="img/icone.svg">
+        <link rel="stylesheet" href="css/bootstrap.css"> <!-- bootstrap css-->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/cabecalho.css">
+        <link rel="stylesheet" href="css/guia.css">
+        <link rel="stylesheet" href="css/rodape.css">
+        <script src="js/bootstrap.bundle.js" defer></script> <!--bootstrap javascript-->
+        <script src="js/menu.js" defer></script> <!-- javascript do menu no mobile -->
+    </head>
+
+    <body>
+        <!-- cabeçalho novo com bootstrap-->
+        <header>
+            <!-- navbar com button group -->
+            <nav class="navbar navbar-expand-lg fixed-top cabecalho" data-bs-theme="dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img class="cabecalho_logo" src="img/icone.svg" alt="Logo da Entomópolis" title="Voltar para o início">
+                    </a>
+
+                    <!-- botão hambúrguer do bootstrap -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                            aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="menuPrincipal">
+
+                        <!-- button group, cada link é um botão do grupo -->
+                        <div class="btn-group menu_botoes" role="group" aria-label="Menu principal">
+                            <a href="sobre.html" class="btn btn-outline-light">Sobre</a>
+                            <a href="loja.html" class="btn btn-outline-light">Loja</a>
+                            <a href="revista.html" class="btn btn-outline-light">Revista</a>
+
+                            <!--  guia, botão dropdown dividido -->
+                            <div class="btn-group" role="group">
+                                <a href="guia.html" class="btn btn-outline-light">Guia</a>
+                                <button type="button" class="btn btn-outline-light dropdown-toggle dropdown-toggle-split"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="visually-hidden">Abrir submenu do guia</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="guia.html#gorgulho">Gorgulho-da-avelã</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-folha">Bicho-folha</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-da-seda">Bicho-da-seda</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        
+        </header>
+
+        <main class="pagina_guia container" id="topo">
+
+            <h1>Guia de cuidados</h1>
+
+            <!-- Parágrafo de introdução -->
+            <p class="intro">
+                Aqui você encontra os <strong>cuidados básicos</strong> para criar
+                invertebrados em casa e um guia para cada espécie do nosso catálogo.
+                <em>Pesquise sempre antes de levar um bichinho para casa!</em>
+                Para saber mais sobre o grupo, veja este
+                <a href="https://pt.wikipedia.org/wiki/Inseto" target="_blank" rel="noopener">artigo sobre insetos</a>.
+            </p>
+
+            <!-- Menu de links para seções desta mesma página -->
+            <nav aria-label="Índice do guia">
+                <ul class="guia_especies">
+                    <li><a href="#basicos">Cuidados básicos</a></li>
+                    <li><a href="#comparativo">Comparativo</a></li>
+                    <li><a href="#gorgulho">Gorgulho-da-avelã</a></li>
+                    <li><a href="#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                    <li><a href="#bicho-folha">Bicho-folha</a></li>
+                    <li><a href="#bicho-da-seda">Bicho-da-seda</a></li>
+                </ul>
+            </nav>
+
+            <!--  Cuidados básicos  -->
+            <section id="basicos">
+                <h2>Cuidados básicos</h2>
+
+                <p>Antes de levar qualquer inseto para casa, siga este passo a passo:</p>
+
+                <!-- lista ordenada -->
+                <ol class="lista_passos">
+                    <li>Pesquise a espécie: temperatura, umidade e alimentação.</li>
+                    <li>Prepare o recipiente com ventilação e uma tampa bem fechada.</li>
+                    <li>Monte o substrato e deixe a umidade estabilizar.</li>
+                    <li>Providencie o alimento certo <em>antes</em> da chegada do animal.</li>
+                </ol>
+            </section>
+
+            <!--  Tabela comparativa  -->
+            <section id="comparativo">
+                <h2>Comparativo rápido</h2>
+
+                <!-- o div para rolar a tabela de lado no celular -->
+                <div class="tabela_rolagem">
+                    <table class="tabela_guia">
+                        <caption>Resumo dos cuidados de cada espécie</caption>
+                        <thead>
+                            <tr>
+                                <th>Espécie</th>           
+                                <th>Temperatura</th>
+                                <th>Umidade</th>
+                                <th>Alimentação</th>
+                                <th>Dificuldade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Gorgulho-da-avelã</th>
+                                <td>Amena</td>
+                                <td>Moderada</td>
+                                <td>Folhas da planta hospedeira</td>
+                                <td>Intermediária</td>
+                            </tr>
+                            <tr>
+                                <th>Louva-a-deus-orquídea</th>
+                                <td>25–30 °C</td>
+                                <td>Alta (60–80%)</td>
+                                <td>Insetos voadores vivos</td>
+                                <td>Avançada</td>
+                            </tr>
+                            <tr>
+                                <th>Bicho-folha</th>
+                                <td>22–28 °C</td>
+                                <td>Alta (60–80%)</td>
+                                <td>Folhas de amora-preta ou carvalho</td>
+                                <td>Fácil</td>
+                            </tr>
+                            <tr>
+                                <th>Bicho-da-seda</th>
+                                <td>23–28 °C</td>
+                                <td>Moderada</td>
+                                <td>Folhas de amoreira</td>
+                                <td>Fácil</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!--  Guias por espécie  -->
+            <h2>Guias por espécie</h2>
+
+            <section class="especie" id="gorgulho">
+                <img src="img/curculio_occidentis.jpeg" alt="Gorgulho-da-avelã (Curculio occidentis)">
+                <h3>Gorgulho-da-avelã</h3>
+                <p>
+                    Besouro de bico longo e curvo. Suas larvas se desenvolvem
+                    dentro de nozes e avelãs.
+                </p>
+                <h4>Ambiente</h4>
+                <p>Recipiente ventilado, com substrato de terra e folhas e umidade moderada.</p>
+                <h4>Alimentação</h4>
+                <p>Folhas frescas da planta hospedeira, como a aveleira.</p>
+                <h5>Dificuldade: intermediária</h5>
+                <p><a href="#topo">Voltar ao topo</a></p>
+            </section>
+
+            <section class="especie" id="louva-a-deus">
+                <img src="img/hymenopus_coronatus.jpeg" alt="Louva-a-deus-orquídea (Hymenopus coronatus)">
+                <h3>Louva-a-deus-orquídea</h3>
+                <p>
+                    Famoso pela aparência de flor, é um predador. Deve ser criado
+                    <strong>sozinho</strong>, pois pode atacar outros louva-a-deus.
+                </p>
+                <h4>Ambiente</h4>
+                <p>Calor constante e borrifadas de água para manter a umidade alta.</p>
+                <h4>Alimentação</h4>
+                <p>Insetos voadores vivos, como moscas, de tamanho proporcional ao do louva-a-deus.</p>
+                <h5>Dificuldade: avançada, não recomendada para iniciantes</h5>
+                <p><a href="#topo">Voltar ao topo</a></p>
+            </section>
+
+            <section class="especie" id="bicho-folha">
+                <img src="img/phyllium_philippinicum.jpg" alt="Bicho-folha (Phyllium philippinicum)">
+                <h3>Bicho-folha</h3>
+                <p>
+                    Inseto que imita uma folha. Calmo e fácil de manter, é uma boa
+                    escolha para quem está começando.
+                </p>
+                <h4>Ambiente</h4>
+                <p>Terrário alto e ventilado, com borrifadas leves de água todos os dias.</p>
+                <h4>Alimentação</h4>
+                <p>Folhas frescas de amora-preta ou de carvalho, trocadas com frequência.</p>
+                <h5>Dificuldade: fácil</h5>
+                <p><a href="#topo">Voltar ao topo</a></p>
+            </section>
+
+            <section class="especie" id="bicho-da-seda">
+                <img src="img/bombyx_mori.jpg" alt="Bicho-da-seda (Bombyx mori)">
+                <h3>Bicho-da-seda</h3>
+                <p>
+                    Larva da mariposa que produz seda. Tem ciclo de vida curto e é
+                    ótima para acompanhar a metamorfose de perto.
+                </p>
+                <h4>Ambiente</h4>
+                <p>Recipiente seco e bem ventilado, longe do sol direto.</p>
+                <h4>Alimentação</h4>
+                <p>Somente folhas de amoreira, limpas e secas.</p>
+                <h5>Dificuldade: fácil</h5>
+                <p><a href="#topo">Voltar ao topo</a></p>
+            </section>
+
+            <!-- div com borda arredondada e cor de fundo, formando um botão -->
+            <div class="botao guia_botao_final"><a href="loja.html">Ver a loja</a></div>
+
+        </main>
+
+        <!-- Rodapé -->
+        <footer class="rodape">
+
+            <div class="rodape_imagem" aria-hidden="true"></div>
+
+            <div class="rodape_interno">
+
+                <div class="rodape_colunas">
+                    <nav class="rodape_coluna" aria-label="Navegação do rodapé">
+                        <h2>Navegação</h2>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="loja.html">Loja</a></li>
+                            <li><a href="revista.html">Revista</a></li>
+                            <li><a href="guia.html">Guia</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="rodape_coluna">
+                        <h2>Redes sociais</h2>
+                        <ul>
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape_coluna">
+                        <h2>Entomópolis</h2>
+                        <p>
+                            Seu refúgio para conhecer, criar e cuidar de insetos e
+                            outros invertebrados exóticos.
+                        </p>
+                    </div>
+                </div>
+
+                <form class="rodape_form" id="formNewsletter" method="post" action="#">
+                    <label for="emailNewsletter">Assine nossas novidades por e-mail</label>
+                    <div class="rodape_form_campos">
+                        <input type="email" id="emailNewsletter" name="email" placeholder="Seu e-mail" required>
+                        <button type="submit">Assinar</button>
+                    </div>
+                </form>
+
+                <p class="rodape_copy">&copy; 2026 Entomópolis. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

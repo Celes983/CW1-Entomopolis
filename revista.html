@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title> Revista | Entomópolis </title>
+        <link rel="icon" href="img/icone.svg">
+        <link rel="stylesheet" href="css/bootstrap.css"> <!-- bootstrap css-->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/revista.css">
+        <link rel="stylesheet" href="css/cabecalho.css">
+        <link rel="stylesheet" href="css/rodape.css">
+        <script src="js/bootstrap.bundle.js" defer></script> <!--bootstrap javascript-->
+        <script src="js/menu.js" defer></script> <!-- javascript do menu no mobile --> 
+
+    </head>
+
+    <body>
+
+        <!-- cabeçalho novo com bootstrap-->
+        <header>
+            <!-- navbar com button group -->
+            <nav class="navbar navbar-expand-lg fixed-top cabecalho" data-bs-theme="dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img class="cabecalho_logo" src="img/icone.svg" alt="Logo da Entomópolis" title="Voltar para o início">
+                    </a>
+
+                    <!-- botão hambúrguer do bootstrap -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                            aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="menuPrincipal">
+
+                        <!-- button group, cada link é um botão do grupo -->
+                        <div class="btn-group menu_botoes" role="group" aria-label="Menu principal">
+                            <a href="sobre.html" class="btn btn-outline-light">Sobre</a>
+                            <a href="loja.html" class="btn btn-outline-light">Loja</a>
+                            <a href="revista.html" class="btn btn-outline-light">Revista</a>
+
+                            <!--  guia, botão dropdown dividido -->
+                            <div class="btn-group" role="group">
+                                <a href="guia.html" class="btn btn-outline-light">Guia</a>
+                                <button type="button" class="btn btn-outline-light dropdown-toggle dropdown-toggle-split"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="visually-hidden">Abrir submenu do guia</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="guia.html#gorgulho">Gorgulho-da-avelã</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-folha">Bicho-folha</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-da-seda">Bicho-da-seda</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        
+        </header>
+
+
+        <main class="pagina_revista container">
+
+            <h1>Revista Entomópolis</h1>
+
+            <p class="intro">
+                Notícias, curiosidades e histórias do <strong>mundo dos insetos</strong>.
+            </p>
+
+            <!-- Menu de âncoras, links para seções desta mesma página -->
+            <nav aria-label="Seções da revista">
+                <ul class="guia_especies">
+                    <li><a href="#destaque">Artigo em destaque</a></li>
+                    <li><a href="#video">Vídeo</a></li>
+                    <li><a href="#curiosidades">Curiosidades</a></li>
+                </ul>
+            </nav>
+
+            <!-- Artigo em destaque -->
+            <section id="destaque">
+                <h2>Artigo em destaque</h2>
+
+                <article class="artigo">
+                    <h3>Por que os besouros são tão resistentes?</h3>
+
+                    <p class="artigo_data">
+                        Publicado em <time datetime="2026-11-10">10 de novembro de 2026</time>
+                    </p>
+
+                    <figure>
+                        <img src="img/besouro.jpeg" alt="Besouro sobre uma folha verde">
+                        <figcaption>Os besouros vivem em quase todos os ambientes do planeta.</figcaption>
+                    </figure>
+
+                    <p>
+                        Com mais de 350 mil espécies conhecidas, os besouros estão entre os
+                        animais mais bem-sucedidos do planeta. Mas o que explica tanto sucesso?
+                    </p>
+
+                    <h4>Um escudo chamado élitro</h4>
+                    <p>
+                        Nos besouros, o primeiro par de asas é endurecido e forma uma espécie
+                        de capa, o <strong>élitro</strong>. Ele protege as asas usadas para voar
+                        e o abdômen, e deixa o animal livre para se enfiar em frestas, cavar o
+                        solo ou subir em plantas sem se machucar.
+                    </p>
+
+                    <h4>Uma armadura natural</h4>
+                    <p>
+                        O corpo é coberto por um exoesqueleto de quitina, um material leve e
+                        resistente. <em>É como usar uma armadura que cresce junto com o bicho.</em>
+                    </p>
+
+                    <h4>Adaptados a quase tudo</h4>
+                    <p>
+                        Há besouros em florestas, desertos, rios e lagos. Alguns comem plantas,
+                        outros madeira, fungos ou até outros insetos. Para ver de perto um
+                        besouro curioso, confira o
+                        <a href="guia.html#gorgulho">guia do gorgulho-da-avelã</a>.
+                    </p>
+                </article>
+            </section>
+
+            <!-- Vídeo do YouTube -->
+            <section id="video">
+                <h2>Para assistir</h2>
+
+                <!-- O div mantem a proporção 16:9 e deixa o vídeo responsivo -->
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/EP2sYK22V_Y"
+                            title="Vídeo do YouTube sobre o besouro rola-bosta"
+                            allowfullscreen loading="lazy"> Vídeo do SBT mostrando o Richard Rasmussen explicando o rola-bosta</iframe>
+                </div>
+            </section>
+
+            <!-- Curiosidades (lista de descrição) -->
+            <section id="curiosidades">
+                <h2>Curiosidades</h2>
+
+                <dl class="curiosidades">
+                    <div class="curiosidade">
+                        <dt>Louva-a-deus</dt>
+                        <dd>Consegue girar a cabeça em cerca de 180°, o que ajuda a localizar as presas.</dd>
+                    </div>
+
+                    <div class="curiosidade">
+                        <dt>Bicho-folha</dt>
+                        <dd>Imita uma folha tão bem que chega a balançar o corpo como se o vento a movesse.</dd>
+                    </div>
+
+                    <div class="curiosidade">
+                        <dt>Bicho-da-seda</dt>
+                        <dd>Cada casulo é feito de um único fio contínuo, com centenas de metros de comprimento.</dd>
+                    </div>
+
+                    <div class="curiosidade">
+                        <dt>Besouros</dt>
+                        <dd>É o grupo com mais espécies entre todos os animais descritos pela ciência.</dd>
+                    </div>
+                </dl>
+            </section>
+
+        </main>
+
+        <footer class="rodape">
+
+            <!-- Faixa com a mesma imagem do banner -->
+            <div class="rodape_imagem" aria-hidden="true"></div>
+
+            <div class="rodape_interno">
+
+                <div class="rodape_colunas">
+                    <nav class="rodape_coluna" aria-label="Navegação do rodapé">
+                        <h2>Navegação</h2>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="loja.html">Loja</a></li>
+                            <li><a href="revista.html">Revista</a></li>
+                            <li><a href="guia.html">Guia</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="rodape_coluna">
+                        <h2>Redes sociais</h2>
+                        <ul>
+                            <!-- links externos q abrem em outra aba -->
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape_coluna">
+                        <h2>Entomópolis</h2>
+                        <p>
+                            Seu refúgio para conhecer, criar e cuidar de insetos e
+                            outros invertebrados exóticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formulário de e-mail -->
+                <form class="rodape_form" id="formNewsletter" method="post" action="#">
+                    <label for="emailNewsletter">Assine nossas novidades por e-mail</label>
+                    <div class="rodape_form_campos">
+                        <input type="email" id="emailNewsletter" name="email" placeholder="Seu e-mail" required>
+                        <button type="submit">Assinar</button>
+                    </div>
+                </form>
+
+                <p class="rodape_copy">&copy; 2026 Entomópolis. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

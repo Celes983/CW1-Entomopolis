@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title> Entomópolis </title>
+        <link rel="icon" href="img/icone.svg">       <!-- logo em svg--> 
+        <link rel="stylesheet" href="css/bootstrap.css"> <!-- bootstrap css-->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/produtos.css">
+        <link rel="stylesheet" href="css/cabecalho.css">
+        <link rel="stylesheet" href="css/rodape.css">
+        <script src="js/bootstrap.bundle.js" defer></script> <!--bootstrap javascript-->
+
+    </head>
+
+    <body>
+
+        <!-- cabeçalho novo com bootstrap-->
+        <header>
+            <!-- navbar com button group -->
+            <nav class="navbar navbar-expand-lg fixed-top cabecalho" data-bs-theme="dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img class="cabecalho_logo" src="img/icone.svg" alt="Logo da Entomópolis" title="Voltar para o início">
+                    </a>
+
+                    <!-- botão hambúrguer do bootstrap -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                            aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="menuPrincipal">
+
+                        <!-- button group, cada link é um botão do grupo -->
+                        <div class="btn-group menu_botoes" role="group" aria-label="Menu principal">
+                            <a href="sobre.html" class="btn btn-outline-light">Sobre</a>
+                            <a href="loja.html" class="btn btn-outline-light">Loja</a>
+                            <a href="revista.html" class="btn btn-outline-light">Revista</a>
+
+                            <!--  guia, botão dropdown dividido -->
+                            <div class="btn-group" role="group">
+                                <a href="guia.html" class="btn btn-outline-light">Guia</a>
+                                <button type="button" class="btn btn-outline-light dropdown-toggle dropdown-toggle-split"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="visually-hidden">Abrir submenu do guia</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="guia.html#gorgulho">Gorgulho-da-avelã</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-folha">Bicho-folha</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-da-seda">Bicho-da-seda</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        
+        </header>
+
+
+        <main>
+
+            <!-- novo banner carrossel com bootstrap -->
+            <div id="carrosselHome" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+
+                <!-- bolinhas de navegação -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselHome" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carrosselHome" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carrosselHome" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carrosselHome" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carrosselHome" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- slide 1, mesmo banner de antes -->
+                    <div class="carousel-item active">
+                        <img src="img/banner_1.jpeg" class="d-block w-100 carrossel_img" alt="Besouros sobre giz de cera coloridos">
+                        <div class="carousel-caption">
+                            <div class="container banner-texto">
+                                <h1>Entomópolis</h1>
+                                <p>Explore nosso catálogo, ou aprenda sobre os insetos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- slide 2 -->
+                    <div class="carousel-item">
+                        <img src="img/banner_2.jpeg" class="d-block w-100 carrossel_img" alt="Vários insetos em exposição">
+                        <div class="carousel-caption">
+                            <div class="container banner-texto">
+                                <h1>Entomópolis</h1> <!--é o mesmo h1, que se repeta nos slides, pode usar varias vezes nesse caso?-->
+                                <p>Explore nosso catálogo, ou aprenda sobre os insetos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- slide 3 -->
+                    <div class="carousel-item">
+                        <img src="img/banner_3.jpeg" class="d-block w-100 carrossel_img" alt="Inseto em coisas amarelas">
+                        <div class="carousel-caption">
+                            <div class="container banner-texto">
+                                <h1>Entomópolis</h1>
+                                <p>Explore nosso catálogo, ou aprenda sobre os insetos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- slide 4 -->
+                    <div class="carousel-item">
+                        <img src="img/banner_4.jpeg" class="d-block w-100 carrossel_img" alt="Besouro jogando uno">
+                        <div class="carousel-caption">
+                            <div class="container banner-texto">
+                                <h1>Entomópolis</h1>
+                                <p>Explore nosso catálogo, ou aprenda sobre os insetos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- slide 5 -->
+                    <div class="carousel-item">
+                        <img src="img/banner_5.jpeg" class="d-block w-100 carrossel_img" alt="Besouro trabalhando na TI">
+                        <div class="carousel-caption">
+                            <div class="container banner-texto">
+                                <h1>Entomópolis</h1>
+                                <p>Explore nosso catálogo, ou aprenda sobre os insetos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- setas anterior e próximo -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselHome" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Slide anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselHome" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Próximo slide</span>
+                </button>
+            </div>
+
+            <!-- Seção "Sobre", o id permite criar um link do menu direto para cá (é uma âncora) -->
+            <section class="sobre container" id="sobre">
+                <h2 class="sobre_titulo">Sobre a Entomópolis</h2>
+
+                <p>
+                    Bem-vindo à Entomópolis, um refúgio para quem se encanta com o
+                    <strong>pequeno mundo dos insetos</strong>. Aqui você encontra
+                    informação, curiosidades e tudo o que precisa para conhecer e
+                    cuidar de invertebrados exóticos.
+                </p>
+
+                <p>
+                    Deixe-se inspirar pelo nosso catálogo e pelo nosso guia.
+                    Conheça nossos <a href="#populares"> insetos mais populares </a>, 
+                    explore curiosidades da <a href="#noticias"> revista </a> ou aprenda a 
+                    cuidar dos seus insetos com os nossos <a href="#guia"> guias. </a>
+                </p>
+            </section>
+
+            <!-- Seção de produtos, cada produto é um card (article) dentro de uma grade -->
+            <!-- Agora os botões dos insetos levam às paginas deles, não á pagina da loja como antes -->
+            <section class="produtos container" id="populares">
+                <h2 class="produtos_titulo">Mais populares</h2>
+
+                <div class="produtos_grade">
+
+                    <article class="card">
+                        <img src="img/curculio_occidentis.jpeg" alt="Curculio_occidentis(Gorgulho-da-avelã)">
+                        <div class="card_corpo">
+                            <h3>Gorgulho-da-avelã</h3>
+                            <p>Um besouro geralmente visto como uma praga no plantio, mas que encanta muitos amantes de insetos pela sua aparência abobalhada.</p>
+                            <p class="card_preco">R$ 24,90</p>
+                            <!-- div com borda arredondada e cor de fundo formando um botão -->
+                            <div class="botao"><a href="produto-gorgulho.html">Ver produto</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/hymenopus_coronatus.jpeg" alt="Hymenopus_coronatus(louva-a-deus-orquidea)">
+                        <div class="card_corpo">
+                            <h3>Louva-a-deus-orquídea</h3>
+                            <p>Apesar de muito conhecido por admiradores de insetos exóticos, esta espécie de louva-a-deus não é recomendada para iniciantes.</p>
+                            <p class="card_preco">R$ 12,50</p>
+                            <div class="botao"><a href="produto-louva-a-deus.html">Ver produto</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/phyllium_philippinicum.jpg" alt="Phyllium philippinicum(bicho-folha)">
+                        <div class="card_corpo">
+                            <h3>Bicho-folha</h3>
+                            <p>Fácil de cuidar e bonito, pode ser a primeira opção de cuidadores iniciantes.</p>
+                            <p class="card_preco">R$ 9,90</p>
+                            <div class="botao"><a href="produto-bicho-folha.html">Ver produto</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/bombyx_mori.jpg" alt="Bombyx_mori (Bicho-da-seda)">
+                        <div class="card_corpo">
+                            <h3>Bicho-da-seda</h3>
+                            <p>Mariposa produtora de seda quando em estágio larval, com ciclo de vida curto.</p>
+                            <p class="card_preco">R$ 19,90</p>
+                            <div class="botao"><a href="produto-bicho-da-seda.html">Ver produto</a></div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Notícias recentes, o iframe carrega o noticia-destaque.html -->
+            <section class="noticias container" id="noticias">
+                <h2 class="noticias_titulo">Notícias recentes</h2>
+
+                <iframe class="noticias_iframe" src="noticia-destaque.html"
+                        title="Notícia em destaque da revista Entomópolis"></iframe>
+            </section>
+
+            <!-- Guia de cuidados, parte genérica do guia na home, guias específicos na página guia.html -->
+            <section class="guia container" id="guia">
+                <h2 class="guia_titulo">Guia de cuidados</h2>
+
+                <img class="guia_imagem" src="img/vivario.jpg" alt="Vivário com plantas e substrato úmido" loading="lazy">
+
+                <p>
+                    Cada espécie tem as suas necessidades, mas alguns cuidados valem
+                    para <strong>quase todos os invertebrados</strong>:
+                </p>
+
+                <ul class="guia_lista">
+                    <li><strong>Ventilação:</strong> o recipiente precisa de entrada de ar e de uma tampa bem fechada.</li>
+                    <li><strong>Umidade:</strong> mantenha o substrato levemente úmido, nunca encharcado.</li>
+                    <li><strong>Alimentação:</strong> varie os alimentos e retire as sobras para evitar mofo.</li>
+                    <li><strong>Ambiente:</strong> evite sol direto e mudanças bruscas de temperatura.</li>
+                </ul>
+
+                <h3>Guias por espécie</h3>
+                <p>Quer detalhes sobre o seu bichinho? Consulte nossos guias de cuidado:</p>
+
+                <!-- mesmo botão dos cards: div com borda arredondada e cor de fundo -->
+                <div class="botao guia_botao"><a href="guia.html">Ver todos os guias</a></div>
+            </section>
+
+        </main>
+
+        <footer class="rodape">
+
+            <!-- Faixa com a mesma imagem do banner-->
+            <div class="rodape_imagem" aria-hidden="true"></div>
+
+            <div class="rodape_interno">
+
+                <div class="rodape_colunas">
+                    <nav class="rodape_coluna" aria-label="Navegação do rodapé">
+                        <h2>Navegação</h2>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="loja.html">Loja</a></li>
+                            <li><a href="revista.html">Revista</a></li>
+                            <li><a href="guia.html">Guia</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="rodape_coluna">
+                        <h2>Redes sociais</h2>
+                        <ul>
+                            <!-- links externos, abrem em outra aba -->
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape_coluna">
+                        <h2>Entomópolis</h2>
+                        <p>
+                            Seu refúgio para conhecer, criar e cuidar de insetos e
+                            outros invertebrados exóticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formulário de e-mail, method, id, name, label e action -->
+                <form class="rodape_form" id="formNewsletter" method="post" action="#">
+                    <label for="emailNewsletter">Assine nossas novidades por e-mail</label>
+                    <div class="rodape_form_campos">
+                        <input type="email" id="emailNewsletter" name="email" placeholder="Seu e-mail" required>
+                        <button type="submit">Assinar</button>
+                    </div>
+                </form>
+
+                <p class="rodape_copy">&copy; 2026 Entomópolis. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

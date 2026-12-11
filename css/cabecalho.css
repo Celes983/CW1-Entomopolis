@@ -1,0 +1,78 @@
+/* barra fixa com fundo escuro quase transparente */
+.cabecalho {
+  --bs-navbar-padding-y: 0.75rem;      /* barra mais alta */
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(0.25rem);
+}
+
+.cabecalho_logo {
+  display: block;
+  height: 3.5rem;
+  width: auto;
+}
+
+/* botoes do menu*/
+.menu_botoes .btn {
+  --bs-btn-padding-y: 0.6rem;
+  --bs-btn-padding-x: 1.25rem;
+  --bs-btn-font-size: 1.15rem;
+  letter-spacing: 0.05rem;
+  text-transform: uppercase;
+
+  /* cores do hover, cores do bootstrap*/
+  --bs-btn-hover-bg: #e8e8a5;
+  --bs-btn-hover-border-color: #e8e8a5;
+  --bs-btn-hover-color: #053827;
+  --bs-btn-active-bg: #e8e8a5;
+  --bs-btn-active-border-color: #e8e8a5;
+  --bs-btn-active-color: #053827;
+}
+
+.menu_botoes .dropdown-menu {
+  --bs-dropdown-font-size: 1.05rem;
+  --bs-dropdown-link-hover-bg: #e8e8a5;
+  --bs-dropdown-link-hover-color: #053827;
+}
+
+/* versao mobile */
+@media (max-width: 991.98px) {
+  .cabecalho {
+    background: rgba(0, 0, 0, 0.85);   /* mais escuro que o de desktop */
+  }
+
+  .cabecalho_logo {
+    height: 2.75rem;
+  }
+
+  .menu_botoes {
+    display: flex;
+    width: 100%;                       /* largura do grupo */
+    margin: 0.75rem 0;
+  }
+
+  /* divisao dos botoes */
+  .menu_botoes > .btn,
+  .menu_botoes > .btn-group {
+    flex: 1 1 0;
+  }
+
+  .menu_botoes .btn {
+    --bs-btn-padding-y: 0.6rem;
+    --bs-btn-padding-x: 0.4rem;
+    --bs-btn-font-size: 0.95rem;
+    letter-spacing: 0;
+  }
+
+  /* seta dropdown mantem tamnho */
+  .menu_botoes .dropdown-toggle-split {
+    flex: 0 0 auto;
+  }
+}
+
+/* celulares menores */
+@media (max-width: 22.5rem) {
+  .menu_botoes .btn {
+    --bs-btn-padding-x: 0.25rem;
+    --bs-btn-font-size: 0.85rem;
+  }
+}

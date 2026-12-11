@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Louva-a-deus-orquídea | Entomópolis</title>
+        <link rel="icon" href="img/icone.svg">
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/cabecalho.css">
+        <link rel="stylesheet" href="css/produto.css">
+        <link rel="stylesheet" href="css/rodape.css">
+        <script src="js/bootstrap.bundle.js" defer></script>
+        <script src="js/produto.js" defer></script>
+    </head>
+
+    <body>
+
+        <!-- cabeçalho novo com bootstrap-->
+        <header>
+            <!-- navbar com button group -->
+            <nav class="navbar navbar-expand-lg fixed-top cabecalho" data-bs-theme="dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img class="cabecalho_logo" src="img/icone.svg" alt="Logo da Entomópolis" title="Voltar para o início">
+                    </a>
+
+                    <!-- botão hambúrguer do bootstrap -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                            aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="menuPrincipal">
+
+                        <!-- button group, cada link é um botão do grupo -->
+                        <div class="btn-group menu_botoes" role="group" aria-label="Menu principal">
+                            <a href="sobre.html" class="btn btn-outline-light">Sobre</a>
+                            <a href="loja.html" class="btn btn-outline-light">Loja</a>
+                            <a href="revista.html" class="btn btn-outline-light">Revista</a>
+
+                            <!--  guia, botão dropdown dividido -->
+                            <div class="btn-group" role="group">
+                                <a href="guia.html" class="btn btn-outline-light">Guia</a>
+                                <button type="button" class="btn btn-outline-light dropdown-toggle dropdown-toggle-split"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="visually-hidden">Abrir submenu do guia</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="guia.html#gorgulho">Gorgulho-da-avelã</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-folha">Bicho-folha</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-da-seda">Bicho-da-seda</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        
+        </header>
+
+        <main class="pagina_produto container">
+
+            <!-- grid boostratp -->
+            <div class="row g-4">
+
+                <div class="col-md-6">
+                    <img class="foto_principal" src="img/hymenopus_coronatus.jpeg" alt="Louva-a-deus-orquídea">
+                    <div class="row g-2 mt-1">
+                        <div class="col-6">
+                            <img class="foto_mini" src="img/louva_deus_2.jpeg" alt="Louva-a-deus-orquídea denovo">
+                        </div>
+                        <div class="col-6">
+                            <img class="foto_mini" src="img/louva_deus_fumando.jpeg" alt="Louva-a-deus fumando">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 produto_info">
+                    <p class="produto_marca">Entomópolis</p>
+                    <h1>Louva-a-deus-orquídea</h1>
+
+                    <p class="produto_cientifico">
+                        <span tabindex="0" data-bs-toggle="tooltip"
+                              data-bs-title="Nome científico, igual em qualquer país">Hymenopus_coronatus</span>
+                    </p>
+
+                    <p class="produto_preco">R$ 12,50</p>
+
+                    <p>
+                        Apesar de muito conhecido por admiradores de insetos exóticos, esta espécie de louva-a-deus não é recomendada para iniciantes.
+                    </p>
+
+                    <ul>
+                        <li><strong>Alimentação:</strong> Insetos voadores vivos, como moscas, de tamanho proporcional ao do louva-a-deus.</li>
+                        <li><strong>Ambiente:</strong> Calor constante e borrifadas de água para manter a umidade alta.</li>
+                        <li><a href="guia.html#louva-a-deus">Ver o guia de cuidados completo</a></li>
+                    </ul>
+
+                    <h2>Nível de cuidado</h2>
+
+                    <p class="mb-1">Dificuldade de criação</p>
+                    <div class="progress mb-3" role="progressbar" aria-label="Dificuldade de criação"
+                         aria-valuenow="55" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 80%">80%</div>
+                    </div>
+
+                    <p class="mb-1">Umidade ideal</p>
+                    <div class="progress mb-4" role="progressbar" aria-label="Umidade ideal"
+                         aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                        <div class="progress-bar" style="width: 70%">70%</div>
+                    </div>
+                    <p class="nota_escala">Escala ilustrativa baseada no guia de cuidados.</p>
+
+                    <p class="mb-1">
+                        <span tabindex="0" data-bs-toggle="tooltip"
+                              data-bs-title="Escolha quantos exemplares você quer">Quantidade</span>
+                    </p>
+
+                    <div class="dropdown dropdown-quantidade mb-3">
+                        <button id="botaoQuantidade" class="btn btn-outline-dark dropdown-toggle" type="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">1</button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">1</a></li>
+                            <li><a class="dropdown-item" href="#">2</a></li>
+                            <li><a class="dropdown-item" href="#">3</a></li>
+                            <li><a class="dropdown-item" href="#">4</a></li>
+                            <li><a class="dropdown-item" href="#">5</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- botao que abre o modal -->
+                    <button type="button" class="btn btn-botao btn-lg w-100"
+                            data-bs-toggle="modal" data-bs-target="#modalInteresse">Tenho interesse</button>
+                </div>
+
+            </div>
+
+            <!-- cards do bootstrap com os outros insetos -->
+            <section class="outros">
+                <h2>Outros insetos</h2>
+
+                <div class="row row-cols-1 row-cols-md-3 g-4">
+
+                    <!-- gorgulho -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="img/curculio_occidentis.jpeg" class="card-img-top" alt="Gorgulho-da-avelã">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Gorgulho-da-avelã</h3>
+                                <p class="card-text">Besouro de bico longo e aparência abobalhada, queridinho de quem gosta de insetos diferentes.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="produto-gorgulho.html" class="btn btn-botao w-100">Ver produto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bicho-folha -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="img/phyllium_philippinicum.jpg" class="card-img-top" alt="Bicho-folha">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Bicho-folha</h3>
+                                <p class="card-text">Fácil de cuidar e bonito, pode ser a primeira opção de cuidadores iniciantes.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="produto-bicho-folha.html" class="btn btn-botao w-100">Ver produto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- bicho-da-seda -->
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="img/bombyx_mori.jpg" class="card-img-top" alt="Bicho-da-seda">
+                            <div class="card-body">
+                                <h3 class="card-title h5">Bicho-da-seda</h3>
+                                <p class="card-text">Mariposa produtora de seda quando em estágio larval, com ciclo de vida curto.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-0 pb-3">
+                                <a href="produto-bicho-da-seda.html" class="btn btn-botao w-100">Ver produto</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- modal do botão "Tenho interesse" -->
+        <div class="modal fade" id="modalInteresse" tabindex="-1" aria-labelledby="tituloModal" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h2 class="modal-title fs-5" id="tituloModal">Tenho interesse: louva-a-deus-orquídea</h2>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p>Quantidade escolhida: <strong id="modalQuantidade">1</strong></p>
+                        <p>
+                            Ainda não temos pedido online. Mande uma mensagem pelo formulário de contato,
+                            escolhendo o assunto "Tenho interesse em um produto", e a gente responde.
+                        </p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                        <a href="sobre.html#contato" class="btn btn-botao">Ir para o contato</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="rodape">
+
+            <!-- Faixa com a mesma imagem do banner (só decorativa) -->
+            <div class="rodape_imagem" aria-hidden="true"></div>
+
+            <div class="rodape_interno">
+
+                <div class="rodape_colunas">
+                    <nav class="rodape_coluna" aria-label="Navegação do rodapé">
+                        <h2>Navegação</h2>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="loja.html">Loja</a></li>
+                            <li><a href="revista.html">Revista</a></li>
+                            <li><a href="guia.html">Guia</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="rodape_coluna">
+                        <h2>Redes sociais</h2>
+                        <ul>
+                            <!-- links externos, q abrem em outra aba -->
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape_coluna">
+                        <h2>Entomópolis</h2>
+                        <p>
+                            Seu refúgio para conhecer, criar e cuidar de insetos e
+                            outros invertebrados exóticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formulário de e-mail -->
+                <form class="rodape_form" id="formNewsletter" method="post" action="#">
+                    <label for="emailNewsletter">Assine nossas novidades por e-mail</label>
+                    <div class="rodape_form_campos">
+                        <input type="email" id="emailNewsletter" name="email" placeholder="Seu e-mail" required>
+                        <button type="submit">Assinar</button>
+                    </div>
+                </form>
+
+                <p class="rodape_copy">&copy; 2026 Entomópolis. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>

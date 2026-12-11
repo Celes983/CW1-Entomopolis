@@ -1,0 +1,137 @@
+.pagina_revista {
+  padding-top: 6rem;               
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+.pagina_revista h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #053827;
+}
+
+/* Títulos de seção, a mesma barra das outras páginas */
+.pagina_revista h2 {
+  display: inline-block;
+  margin: 2.5rem 0 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+.pagina_revista h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.6rem;
+  color: #2e7d32;
+}
+
+.pagina_revista h4 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.2rem;
+  color: #111111;
+}
+
+.pagina_revista p {
+  margin: 0 0 1rem;
+}
+
+.intro {
+  max-width: 55rem;
+  text-align: justify;
+}
+
+/* Links no texto, formatação diferente da padrão */
+.pagina_revista p a {
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 0.125rem dashed #2e7d32;
+}
+
+.pagina_revista p a:hover {
+  background: #e8e8a5;
+}
+
+/* Artigo */
+.artigo {
+  max-width: 55rem;
+}
+
+.artigo_data {
+  font-size: 0.9rem;
+  color: #777777;
+}
+
+.artigo figure {
+  margin: 0 0 1.5rem;
+}
+
+.artigo img {
+  display: block;
+  width: 100%;
+  max-height: 22rem;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.artigo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #555555;
+}
+
+.artigo p {
+  text-align: justify;
+}
+
+/* Vídeo responsivo */
+.video {
+  width: 100%;
+  max-width: 50rem;
+  aspect-ratio: 16 / 9;            /* mantem a proporção nos outros tamanhos de tela */
+}
+
+.video iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+/* Curiosidades (CSS Grid) */
+.curiosidades {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 0;
+}
+
+.curiosidade {
+  padding: 1rem 1.5rem;
+  background: #f3f7ee;
+  border-left: 0.35rem solid #9acd3f;
+  border-radius: 0.5rem;
+}
+
+.curiosidade dt {
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.curiosidade dd {
+  margin: 0;
+}
+
+/* Celular, com curiosidades em uma coluna */
+@media (max-width: 40rem) {
+  .curiosidades {
+    grid-template-columns: 1fr;
+  }
+}

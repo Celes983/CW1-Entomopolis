@@ -1,0 +1,187 @@
+.pagina_sobre {
+  padding-top: 6rem;              
+  padding-bottom: 3rem;
+  color: #333333;
+  font-size: 1.1rem;
+}
+
+.pagina_sobre h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: #053827;
+}
+
+/* Títulos de seção, com a mesma barra das outras páginas */
+.pagina_sobre h2 {
+  display: inline-block;
+  margin: 2.5rem 0 1.5rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 0.5rem solid #e8e8a5;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: #111111;
+}
+
+.pagina_sobre p {
+  margin: 0 0 1rem;
+}
+
+/* Links no texto*/
+.pagina_sobre p a {
+  color: #2e7d32;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 0.125rem dashed #2e7d32;
+}
+
+.pagina_sobre p a:hover {
+  background: #e8e8a5;
+}
+
+/* imagem flutuando do quem somos*/
+.quem_somos {
+  display: flow-root;             
+}
+
+.quem_somos img {
+  float: right;
+  width: 35%;
+  max-width: 20rem;
+  margin: 0 0 1rem 1.5rem;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Arruma o formato e lugar do SVG*/
+.logo_sobre {
+  display: block;
+  width: 6rem;
+  height: auto;
+  margin: 0 0 1.5rem;
+}
+
+/* Valores (CSS Grid) */
+.valores_grade {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.valor {
+  padding: 1.5rem;
+  background: #f3f7ee;
+  border-top: 0.35rem solid #9acd3f;
+  border-radius: 0.5rem;
+}
+
+.valor h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  color: #2e7d32;
+}
+
+.valor p {
+  margin: 0;
+}
+
+/* Formulário de contato */
+.form_contato {
+  max-width: 50rem;
+  padding: 1.5rem;
+  background: #f3f7ee;
+  border-radius: 0.5rem;
+}
+
+.form_grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.campo_largo {
+  grid-column: 1 / -1;             /* ocupa as duas colunas */
+}
+
+.form_contato label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.form_contato input[type="text"],
+.form_contato input[type="email"],
+.form_contato select,
+.form_contato textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.75rem;
+  border: 0.125rem solid #9acd3f;
+  border-radius: 0.5rem;
+  background: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.form_contato textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.form_contato fieldset {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border: 0.125rem solid #cfe8bd;
+  border-radius: 0.5rem;
+}
+
+.form_contato legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+/* Botões de rádio e caixa de seleção, rótulo ao lado, sem negrito */
+.opcao {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.opcao label {
+  margin: 0;
+  font-weight: normal;
+}
+
+.form_contato button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: #9acd3f;
+  color: #111111;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form_contato button:hover {
+  background: #b5e05a;
+}
+
+/* Celular, tudo em uma coluna e imagem sem float */
+@media (max-width: 40rem) {
+  .valores_grade,
+  .form_grade {
+    grid-template-columns: 1fr;
+  }
+
+  .quem_somos img {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: none;
+    margin: 0 0 1rem;
+  }
+}

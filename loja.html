@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width">
+        <title> Loja | Entomópolis </title>
+        <link rel="icon" href="img/icone.svg">
+        <link rel="stylesheet" href="css/bootstrap.css"> <!-- bootstrap css-->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/produtos.css">
+        <link rel="stylesheet" href="css/cabecalho.css">
+         <link rel="stylesheet" href="css/loja.css">
+        <link rel="stylesheet" href="css/rodape.css">
+        <script src="js/bootstrap.bundle.js" defer></script> <!--bootstrap javascript-->
+        <script src="js/menu.js" defer></script> <!-- javascript do menu no mobile --> 
+
+    </head>
+
+    <body>
+
+        <!-- cabeçalho novo com bootstrap-->
+        <header>
+            <!-- navbar com button group -->
+            <nav class="navbar navbar-expand-lg fixed-top cabecalho" data-bs-theme="dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img class="cabecalho_logo" src="img/icone.svg" alt="Logo da Entomópolis" title="Voltar para o início">
+                    </a>
+
+                    <!-- botão hambúrguer do bootstrap -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+                            aria-expanded="false" aria-label="Abrir menu">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse justify-content-lg-end" id="menuPrincipal">
+
+                        <!-- button group, cada link é um botão do grupo -->
+                        <div class="btn-group menu_botoes" role="group" aria-label="Menu principal">
+                            <a href="sobre.html" class="btn btn-outline-light">Sobre</a>
+                            <a href="loja.html" class="btn btn-outline-light">Loja</a>
+                            <a href="revista.html" class="btn btn-outline-light">Revista</a>
+
+                            <!--  guia, botão dropdown dividido -->
+                            <div class="btn-group" role="group">
+                                <a href="guia.html" class="btn btn-outline-light">Guia</a>
+                                <button type="button" class="btn btn-outline-light dropdown-toggle dropdown-toggle-split"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                    <span class="visually-hidden">Abrir submenu do guia</span>
+                                </button>
+                                <ul class="dropdown-menu dropdown-menu-end">
+                                    <li><a class="dropdown-item" href="guia.html#gorgulho">Gorgulho-da-avelã</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#louva-a-deus">Louva-a-deus-orquídea</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-folha">Bicho-folha</a></li>
+                                    <li><a class="dropdown-item" href="guia.html#bicho-da-seda">Bicho-da-seda</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        
+        </header>
+
+
+        <main class="pagina_loja container">
+            <h1>Loja</h1>
+
+            <p class="intro">
+                Escolha o seu próximo companheiro de seis (ou mais) patas! Todos os
+                animais do catálogo são criados com cuidado, e os
+                <strong>suprimentos</strong> ajudam a montar o vivário ideal.
+            </p>
+
+            <!-- Menu de âncoras,links para seções desta mesma página -->
+            <nav aria-label="Seções da loja">
+                <ul class="guia_especies">
+                    <li><a href="#insetos">Insetos</a></li>
+                    <li><a href="#suprimentos">Suprimentos</a></li>
+                </ul>
+            </nav>
+
+            <!-- Formulário de filtro com method, id, name, label e action -->
+            <form class="filtro" id="formFiltro" method="get" action="loja.html">
+                <div class="filtro_campos">
+
+                    <div>
+                        <label for="campoBusca">Buscar</label>
+                        <input type="search" id="campoBusca" name="busca" placeholder="Ex.: besouro">
+                    </div>
+
+                    <div>
+                        <label for="categoria">Categoria</label>
+                        <select id="categoria" name="categoria">
+                            <option value="todas">Todas</option>
+                            <option value="insetos">Insetos</option>
+                            <option value="suprimentos">Suprimentos</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="ordem">Ordenar por</label>
+                        <select id="ordem" name="ordem">
+                            <option value="nome">Nome</option>
+                            <option value="menor-preco">Menor preço</option>
+                            <option value="maior-preco">Maior preço</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Filtrar</button>
+                </div>
+            </form>
+
+            <!-- Insetos -->
+            <section id="insetos">
+                <h2>Insetos</h2>
+
+                <div class="produtos_grade">
+
+                    <article class="card">
+                        <img src="img/curculio_occidentis.jpeg" alt="Gorgulho-da-avelã (Curculio occidentis)">
+                        <div class="card_corpo">
+                            <h3>Gorgulho-da-avelã</h3>
+                            <p>Besouro de bico longo e aparência abobalhada, queridinho de quem gosta de insetos diferentes.</p>
+                            <p class="card_preco">R$ 24,90</p>
+                            <div class="botao"><a href="produto-gorgulho.html">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/hymenopus_coronatus.jpeg" alt="Louva-a-deus-orquídea (Hymenopus coronatus)">
+                        <div class="card_corpo">
+                            <h3>Louva-a-deus-orquídea</h3>
+                            <p>Predador com aparência de flor. Não é recomendado para iniciantes.</p>
+                            <p class="card_preco">R$ 12,50</p>
+                            <div class="botao"><a href="produto-louva-a-deus.html">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/phyllium_philippinicum.jpg" alt="Bicho-folha (Phyllium philippinicum)">
+                        <div class="card_corpo">
+                            <h3>Bicho-folha</h3>
+                            <p>Calmo, bonito e fácil de cuidar. Boa primeira opção para iniciantes.</p>
+                            <p class="card_preco">R$ 9,90</p>
+                            <div class="botao"><a href="produto-bicho-folha.html">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/bombyx_mori.jpg" alt="Bicho-da-seda (Bombyx mori)">
+                        <div class="card_corpo">
+                            <h3>Bicho-da-seda</h3>
+                            <p>Mariposa produtora de seda, com ciclo de vida curto e ótimo para acompanhar a metamorfose.</p>
+                            <p class="card_preco">R$ 19,90</p>
+                            <div class="botao"><a href="produto-bicho-da-seda.html">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Suprimentos -->
+            <section id="suprimentos">
+                <h2>Suprimentos</h2>
+
+                <div class="produtos_grade">
+
+                    <article class="card">
+                        <img src="img/substrato.jpg" alt="Saco de substrato para vivário">
+                        <div class="card_corpo">
+                            <h3>Substrato para vivário</h3>
+                            <p>Mistura macia e úmida, boa para escavar e se esconder.</p>
+                            <p class="card_preco">R$ 18,90</p>
+                            <div class="botao"><a href="sobre.html#contato">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/terrario.jpg" alt="Pote de criação com tampa ventilada">
+                        <div class="card_corpo">
+                            <h3>Pote de criação</h3>
+                            <p>Pote com tampa ventilada, ideal para pequenas criações.</p>
+                            <p class="card_preco">R$ 12,50</p>
+                            <div class="botao"><a href="sobre.html#contato">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/folhas_secas.jpeg" alt="Folhas secas para vivário">
+                        <div class="card_corpo">
+                            <h3>Folhas secas</h3>
+                            <p>Abrigo e alimento natural para o vivário.</p>
+                            <p class="card_preco">R$ 9,90</p>
+                            <div class="botao"><a href="sobre.html#contato">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="img/borrifador.jpeg" alt="Borrifador de água">
+                        <div class="card_corpo">
+                            <h3>Borrifador</h3>
+                            <p>Ajuda a manter a umidade certa, com borrifadas leves.</p>
+                            <p class="card_preco">R$ 14,90</p>
+                            <div class="botao"><a href="sobre.html#contato">Tenho interesse</a></div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+        </main>
+
+        <footer class="rodape">
+
+            <!-- Faixa com a mesma imagem do banner (só decorativa) -->
+            <div class="rodape_imagem" aria-hidden="true"></div>
+
+            <div class="rodape_interno">
+
+                <div class="rodape_colunas">
+                    <nav class="rodape_coluna" aria-label="Navegação do rodapé">
+                        <h2>Navegação</h2>
+                        <ul>
+                            <li><a href="index.html">Início</a></li>
+                            <li><a href="loja.html">Loja</a></li>
+                            <li><a href="revista.html">Revista</a></li>
+                            <li><a href="guia.html">Guia</a></li>
+                            <li><a href="sobre.html">Sobre</a></li>
+                        </ul>
+                    </nav>
+
+                    <div class="rodape_coluna">
+                        <h2>Redes sociais</h2>
+                        <ul>
+                            <!-- links externos, q abrem em outra aba -->
+                            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="rodape_coluna">
+                        <h2>Entomópolis</h2>
+                        <p>
+                            Seu refúgio para conhecer, criar e cuidar de insetos e
+                            outros invertebrados exóticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Formulário de e-mail -->
+                <form class="rodape_form" id="formNewsletter" method="post" action="#">
+                    <label for="emailNewsletter">Assine nossas novidades por e-mail</label>
+                    <div class="rodape_form_campos">
+                        <input type="email" id="emailNewsletter" name="email" placeholder="Seu e-mail" required>
+                        <button type="submit">Assinar</button>
+                    </div>
+                </form>
+
+                <p class="rodape_copy">&copy; 2026 Entomópolis. Todos os direitos reservados.</p>
+            </div>
+        </footer>
+
+    </body>
+
+</html>
